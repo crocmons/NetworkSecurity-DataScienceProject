@@ -8,6 +8,8 @@ from networksecurity.components.model_trainer import ModelTrainer
 import sys
 
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     try:
         # data training pipeline config class
